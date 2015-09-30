@@ -40,7 +40,7 @@ The robot is controlled by an Arduino, which receives voice commands from an And
 [Kobuki controlled by voice commands](https://www.youtube.com/watch?v=MuiPCSegu9s)
 
 ## Resources
-[Android client](http://ge.tt/api/1/files/556RAOL2/0/blob?download)
+[Android client (direct download)](http://ge.tt/api/1/files/556RAOL2/0/blob?download)
 
 **Libs used**
 

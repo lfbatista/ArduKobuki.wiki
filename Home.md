@@ -1,10 +1,10 @@
-# Projeto 3 - Robô Controlado por Voz
+# ArduKobuki - Kobuki controled by voice commands
 
-## Objetivo
-O projeto consiste na implementação de hardware e software que permite controlar a navegação do robô Turtlebot por comandos de voz simples, tais como "em frente", "virar à direita", "parar", etc.
-O robô é controlado por um Arduino, o qual recebe comandos de voz de um cliente Android, via Bluetooth.
+## Summary
+The project consists in the implementation of hardware and software that lets you control the Turtlebot robot navigation by simple voice commands such as "forward", "turn right", "stop", etc.
+The robot is controlled by an Arduino, which receives voice commands from an Android client, via Bluetooth.
 
-## Tarefas realizadas
+## What's done
   - Levantamento de requisitos e design da arquitetura do sistema
   - Controlar o robô Turtlebot via Arduino (ver secção Recursos)
   - Implementação de cliente móvel com comunicação Android <-> Arduino via Bluetooth
@@ -12,50 +12,46 @@ O robô é controlado por um Arduino, o qual recebe comandos de voz de um client
   - Adição de envio de comandos para o Arduino
   - Desenvolvimento da biblioteca Arduino para controlar o robô com base nos comandos recebidos
 
-## Equipamento utilizado
+## Used tech
   * Kobuki Turtlebot
-  * Arduino + módulo bluetooth HC06 + componentes + bboard
-  * Cablagem
+  * Arduino + HC06 bluetooth module + breadboard
+  * Wires/clabes
   * Smartphone/tablet
 
-## Diagramas de Arquitetura 
-Arquitetura da solução:
+## Architecture Diagrams
+Solution architecture:
 
 {{:proj1415_3:arch.png?500|}}
 
 
 
-Diagrama de blocos:
+Block diagram:
 
 {{:proj1415_3:diagrama_de_blocos.png?500|}}
 
 ## Memória do projeto 
 
 
-Artigo do projeto: 
+Project paper: 
 
 [[http://www.slideshare.net/batistaluisfilipe/voice-interface-for-robot-instruction|Voice Interface for Robot Instructions]]
 
-Vídeo de demostração do projeto: 
+Video demo: 
 
 [[https://www.youtube.com/watch?v=MuiPCSegu9s|Kobuki controlled by voice commands]]
 ## Recursos
 [[http://ge.tt/api/1/files/556RAOL2/0/blob?download|Download do cliente Android]]
 
-Repositório do projeto:
+Libs used:
 
-[[https://github.com/lfbatista/ArduKobuki|GitHub: ArduKobuki]]
-
-Bibliotecas usadas:
-
-[ss](http://cmusphinx.sourceforge.net)
+[Pocket Sphinx, for speech recognition](http://cmusphinx.sourceforge.net)
 [[(http://cmusphinx.sourceforge.net)|Pocket Sphinx, para reconhecimento de voz]]
 
 [[http://amarino-toolkit.net|Amarino, para comunicação bluetooth]]
 
-Ligação Arduino - Kobuki:
+Arduino - Kobuki connection:
 
-{{http://i.imgur.com/SjBTjUf.jpg?4## }
+![Arduino - Kobuki connection](http://i.imgur.com/SjBTjUf.jpg?4)
 
-## Projetos Relacionados 
+## Related projects
 [Arduino and Android Voice control Robot](http://learnhowtomakerobot.blogspot.in/2014/11/arduino-and-android-voice-control-robot.html)

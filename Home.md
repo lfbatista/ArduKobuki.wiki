@@ -1,7 +1,7 @@
 # ArduKobuki - Kobuki controled by voice commands
 
 ## Summary
-This project consists in the implementation of hardware and software that lets you control the Kobuki Turtlebot robot navigation by simple voice commands such as "forward", "turn right", "stop", etc.
+This project aims the implementation of hardware and software that lets you control the Kobuki Turtlebot robot navigation by simple voice commands such as "forward", "turn right", "stop", etc.
 The robot is controlled by an Arduino, which receives voice commands from an Android client, via Bluetooth.
 
 ## What's done
@@ -19,37 +19,38 @@ The robot is controlled by an Arduino, which receives voice commands from an And
   * Smartphone/tablet
 
 ## Architecture Diagrams
-Solution architecture:
+**Solution architecture**
 
-[proj1415_3:arch.png?500](Solution architecture)
+![Solution architecture](http://i.imgur.com/v780PXY.png?500)
 
-Block diagram:
 
-![proj1415_3:diagrama_de_blocos.png?500](Block diagram)
+**Block diagram**
+
+![Block diagram](http://i.imgur.com/OX2TqgE.png?500)
 
 ## Project memo
 
 
-Project paper: 
+**Project paper**
 
 [Voice Interface for Robot Instructions](http://www.slideshare.net/batistaluisfilipe/voice-interface-for-robot-instruction)
 
-Video demo: 
+**Video demo**
 
-[[https://www.youtube.com/watch?v=MuiPCSegu9s|Kobuki controlled by voice commands]]
+[Kobuki controlled by voice commands](https://www.youtube.com/watch?v=MuiPCSegu9s)
 
 ## Resources
 [Android client](http://ge.tt/api/1/files/556RAOL2/0/blob?download)
 
-Libs used:
+**Libs used**
 
 [Pocket Sphinx, for speech recognition](http://cmusphinx.sourceforge.net)
 
 [Amarino, for bluetooth communication](http://amarino-toolkit.net)
 
-Arduino - Kobuki connection:
+**Arduino - Kobuki connection**
 
-![Arduino - Kobuki connection](http://i.imgur.com/SjBTjUf.jpg?4)
+![Arduino - Kobuki connection](http://i.imgur.com/SjBTjUf.jpg?500)
 
 ## Related projects
 [Arduino and Android Voice control Robot](http://learnhowtomakerobot.blogspot.in/2014/11/arduino-and-android-voice-control-robot.html)
